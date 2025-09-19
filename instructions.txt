@@ -1,0 +1,32 @@
+Dans le dossier backend, créer un dossier app et le fichier manage.py qui lance le serveur.
+
+project/
+├─ app/
+│  ├─ __init__.py
+│  ├─ config.py
+│  ├─ models.py
+│  ├─ routes/
+│  │  ├─ auth.py
+│  │  ├─ properties.py
+│  │  └─ admin.py
+│  └─ utils.py
+├─ migrations/
+├─ manage.py
+├─ requirements.txt
+└─ .env
+
+
+DOSSIER APP
+Le dossier app contient le fichier des dépendannces ( requirements.txt), le fichier des variables d'environnement, des configs, des models, etc, selon votre desir de structure
+Installer les dépendance en se positionnenat dans le dossier app/ : pip install -r requirements.txt après avoir activer l'env virtuel.
+
+Les commandes d'initialisation sont lancer dans le dossier contenant le fichier .env : (dossier racine ou .app )
+flask db init
+flask db migrate -m "init"
+flask db upgrade
+
+Pour lancer l'app, cd dans le dossier racine et : python manage.py ou flask run --host=0.0.0.0 --port=5000
+
+Mais je voudrais que le fichier model soit subdiviser en plusieurs fichiers pour chaque model et qu'elle soit contenu dans un dossier model
+
+email="admin@example.com", name="Admin", "password":"StrongPassword123!"
